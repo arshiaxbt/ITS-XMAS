@@ -1,6 +1,8 @@
 # Logs
 *.log
-*.txt
+advent_log*.txt
+output*.txt
+error*.txt
 
 # Python
 __pycache__/
